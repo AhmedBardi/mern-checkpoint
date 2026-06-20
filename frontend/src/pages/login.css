@@ -1,0 +1,12 @@
+.formLogin{
+border: 2px solid gray;
+padding: 30px;
+width: 50%;
+margin: 5% auto;
+
+/* display: flex; */
+/* justify-content: center; */
+/* align-items: center; */
+box-shadow: 2px -1px 2px 1px;
+border-radius: 10px;
+}
